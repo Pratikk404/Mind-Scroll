@@ -27,7 +27,7 @@ Developed during **Hackverse 2.0 Hackathon (24 Hours)**.
 https://the-mind-scroll.netlify.app/
 
 📱 Android APK  
-Available in the `/android` folder.
+`app-release.apk` in the repository root.
 
 ---
 
@@ -82,15 +82,17 @@ Data persistence handled using **localStorage**.
 ```
 MindScroll
 │
-├── android/
-│ ├── app-release.apk
-│ ├── app-release.aab
-│ └── build files
-│
-├── mindscroll-v7.html
-├── license.txt
-└── readme.txt
+├── mindscroll-v7.html     # Single-page web app (HTML + CSS + JS)
+├── app-release.apk        # Android build packaged with WebIntoApp
+├── app-release.aab        # Play Store bundle
+└── license.txt
 ```
+
+## 📱 Android Build
+
+The APK is produced by [WebIntoApp](https://www.webintoapp.com) from the web build on the free plan, so the binary is signed with WebIntoApp's certificate rather than a project-owned key. Nothing here is packaged for a signed release from this repository's own keystore.
+
+Signing keys and keystores are excluded by `.gitignore` and must never be committed.
 
 ---
 
